@@ -40,7 +40,7 @@ LICENSE                 MIT license
 Clone the repository:
 
 ```bash
-git clone https://github.com/ramirop2021/The-Role-of-Connection-Density-in-an-Adaptive-Network-with-Chaotic-Units.git
+git clone https://github.com/plussramiro/The-Role-of-Connection-Density-in-an-Adaptive-Network-with-Chaotic-Units.git
 cd The-Role-of-Connection-Density-in-an-Adaptive-Network-with-Chaotic-Units
 ```
 
@@ -350,16 +350,21 @@ Because the simulation includes stochastic initial network generation, random no
 
 If you use the code or data provided in this repository, please cite the associated research paper:
 
-Ramiro Pluss and Pablo Martin Gleiser.  
-**“The Role of Connection Density in an Adaptive Network with Chaotic Units.”**  
-*arXiv preprint*, arXiv:2505.11437.
+Ramiro Plüss and Pablo Martín Gleiser.  
+**“The role of connection density in an adaptive network with chaotic units.”**  
+*Nonlinear Science*, vol. 9, 100215, 2026. DOI: [10.1016/j.nls.2026.100215](https://doi.org/10.1016/j.nls.2026.100215)
+
+Preprint: [arXiv:2505.11437](https://arxiv.org/abs/2505.11437)
 
 ```bibtex
-@article{pluss2025connection,
-  title   = {The Role of Connection Density in an Adaptive Network with Chaotic Units},
-  author  = {Pluss, Ramiro and Gleiser, Pablo Martin},
-  journal = {arXiv preprint arXiv:2505.11437},
-  year    = {2025}
+@article{pluss2026connection,
+  title   = {The role of connection density in an adaptive network with chaotic units},
+  author  = {Pl{\"u}ss, Ramiro and Gleiser, Pablo Mart{\'\i}n},
+  journal = {Nonlinear Science},
+  volume  = {9},
+  pages   = {100215},
+  year    = {2026},
+  doi     = {10.1016/j.nls.2026.100215}
 }
 ```
 
@@ -371,7 +376,7 @@ Ramiro Pluss and Pablo Martin Gleiser.
 
 - Email: rpluss@itba.edu.ar
 - LinkedIn: [https://www.linkedin.com/in/ramiropluss/](https://www.linkedin.com/in/ramiropluss/)
-- GitHub: [https://github.com/ramirop2021](https://github.com/ramirop2021)
+- GitHub: [https://github.com/plussramiro](https://github.com/plussramiro)
 
 ---
 
